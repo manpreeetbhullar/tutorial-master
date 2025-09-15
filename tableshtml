@@ -1,0 +1,13 @@
+<table>
+
+    <tr><th>Column1</th>column2</tr>
+    <tr><th>1</th>1</tr>
+    <tr><th>2</th>2</tr>
+    <tr><th>3</th>3</tr>
+    <tr><th>4</th>4</tr>
+    <tr><th>5</th>5</tr>
+    <tfoot>
+    <center>This is the footer</center>
+    </tfoot>
+    </tfoot>
+    </table>

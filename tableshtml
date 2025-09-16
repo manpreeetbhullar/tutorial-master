@@ -1,13 +1,71 @@
 <table>
+<thread>
+    <th>Column1</th>
+    <th>Column2</th>
+    <th>Column3</th>
+    <th>Column4</th>
+    </thread>
+    <tr>
+    <td colspan="4" style="background": blue>"1</td>
+    </tr>
+    <tr>
+    <td style="background :blue">2</td>
+    <td rowspan="3" style="background": red>"2</td>
+    <td rowspan="3" colspan="2" style="background": yellow>"3</td>
+    </tr>
+    <tr>
+    <td style="background: blue">3</td>
+    </tr>
+    <tr>
+    <td style="background :blue">4</td>
+    </tr>
+    </table>
+    <!--table using sectioning elements & caption-->
+    <br />
+    <br />
+    <br />
+    <br />
 
-    <tr><th>Column1</th>column2</tr>
-    <tr><th>1</th>1</tr>
-    <tr><th>2</th>2</tr>
-    <tr><th>3</th>3</tr>
-    <tr><th>4</th>4</tr>
-    <tr><th>5</th>5</tr>
+    <style>
+    table, th, td{
+        border:1px solid black;
+        border-collapse:collapse;
+    }
+    th{
+        background:lightblue;
+        padding:4px;
+    }
+    </style>
+
+    <table>
+    <caption>Table Titlt</caption>
+    <thread>
+    <tr>
+    <th>Heading1</th>
+    <th>Heading2</th>
+    <th>Heading3</th>
+    </tr>
+
+    </thread>
+
+    <tbody>
+    <tr>
+    <td>Cell 1</td>
+    <td>Cell 2</td>
+    <td>Cell 3</td>
+    </tr>
+    <tr>
+    <td>Cell 4</td>
+    <td>Cell 5</td>
+    <td>Cell 6</td>
+    </tr>
+    </tbody>
+
     <tfoot>
-    <center>This is the footer</center>
-    </tfoot>
+    <td colspan="3 "align="center">Footer</td>
     </tfoot>
     </table>
+    
+
+
+
